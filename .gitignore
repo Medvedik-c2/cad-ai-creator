@@ -1,0 +1,12 @@
+# Виртуальное окружение
+.venv/
+
+# Кэш Python
+__pycache__/
+*.py[cod]
+
+# Экспортированные модели (STEP/STL)
+out/
+
+# Служебные файлы IDE
+*.code-workspace
