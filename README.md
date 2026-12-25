@@ -1,5 +1,7 @@
 ﻿# CAD AI creator — build123d + OCP CAD Viewer в VS Code
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 Проект для параметрического 3D-моделирования кодом: пишем (или просим ИИ-агента
 написать) модель на Python-библиотеке **build123d**, а справа прямо во вкладке
 VS Code открывается интерактивное 3D-окно **OCP CAD Viewer** — вращение мышью,
@@ -34,6 +36,7 @@ CAD AI creator\
 ├── bore_gauge.py           серия калибров-пробок Ø15…Ø30 мм (шаг 1 мм)
 ├── gauge_connector.py      общий соединитель серии: ось-винт + гайка-барашек
 ├── requirements.txt
+├── LICENSE                 текст лицензии MIT
 └── README.md
 ```
 
@@ -271,3 +274,14 @@ python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 code --install-extension bernhard-42.ocp-cad-viewer
 ```
+
+## Лицензия
+
+[MIT](LICENSE) © cad-ai-creator contributors.
+
+Коротко: пользуйтесь, копируйте, меняйте, публикуйте, продавайте — в том числе в
+закрытых и коммерческих проектах. Условие одно: во всех копиях (кода, STEP/STL и
+прочих производных) сохраняйте текст лицензии и строку копирайта. Гарантий нет —
+модели и код идут «как есть», ответственность за допуски, посадки и безопасность
+напечатанных деталей лежит на том, кто их применяет.
+
